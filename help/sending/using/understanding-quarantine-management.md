@@ -144,11 +144,11 @@ Il numero massimo di nuovi tentativi da eseguire in caso di stato **[!UICONTROL 
 
 È inoltre possibile rimuovere manualmente la quarantena di un indirizzo.  Per rimuovere manualmente un indirizzo dall&#39;elenco di quarantena, è possibile rimuoverlo dall&#39;elenco oppure modificarne lo stato in **[!UICONTROL Valid]**.
 
-* Selezionare l&#39;indirizzo dall&#39;elenco **[!UICONTROL Administration > Channels > Quarantines > Addresses]** e selezionare **[!UICONTROL Delete element]**.
+* Select l&#39;indirizzo dall&#39;elenco **[!UICONTROL Administration > Channels > Quarantines > Addresses]** e selezionare **[!UICONTROL Delete element]**.
 
   ![](assets/quarantine-delete-address.png)
 
-* Selezionare un indirizzo e modificarne **[!UICONTROL Status]** in **[!UICONTROL Valid]**.
+* Select ha un indirizzo e ne ha modificato **[!UICONTROL Status]** in **[!UICONTROL Valid]**.
 
   ![](assets/quarantine-valid-status.png)
 
@@ -187,7 +187,7 @@ Se un utente qualifica un&#39;e-mail come spam ([ciclo di feedback](https://expe
 
 >[!NOTE]
 >
->In Adobe Campaign la quarantena distingue tra maiuscole e minuscole. Accertati di importare gli indirizzi e-mail in lettere minuscole, in modo che non vengano reindirizzate in un secondo momento.
+>In Adobe Campaign la quarantena è soggetta a distinzione maiuscole/minuscole. Accertati di importare gli indirizzi e-mail in lettere minuscole, in modo che non vengano reindirizzate in un secondo momento.
 
 Nell’elenco degli indirizzi messi in quarantena (vedi [Identificazione degli indirizzi messi in quarantena per l’intera piattaforma](#identifying-quarantined-addresses-for-the-entire-platform)), il campo **[!UICONTROL Error reason]** indica per quale motivo l’indirizzo selezionato è stato messo in quarantena.
 
