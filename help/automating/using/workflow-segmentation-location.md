@@ -56,11 +56,11 @@ Puoi inviare un’e-mail di targeting ai clienti contenente le offerte sui loro 
 1. Trascina e rilascia un&#39;attività [Segmentation](../../automating/using/segmentation.md) e fai doppio clic su di essa.
 1. Per eseguire il targeting delle persone nella prima città, fai clic sul segmento e quindi apri la transizione. In questo caso si tratta di Boston.
 1. Trascina e rilascia **[!UICONTROL Location]** e seleziona **[!UICONTROL City]** con l’operatore **[!UICONTROL equals to]** e il valore **[!UICONTROL Boston]**.
-Nota: per raggiungere tutte le persone che sono entrate a Boston, senza far distinzione tra maiuscole e minuscole, deseleziona l’opzione che effettua tale distinzione.
+Nota: per raggiungere tutte le persone che sono entrate a Boston, senza distinzione maiuscole/minuscole, deseleziona l’opzione per distinzione maiuscole/minuscole.
 1. Fai clic su **[!UICONTROL Confirm]**.
 1. In **[!UICONTROL List of outbound segments]**, fai clic su **[!UICONTROL Add an element]** e su ![](assets/edit_darkgrey-24px.png) per creare un segmento che esegue il targeting delle persone nella seconda città. In questo caso si tratta di Chicago.
 1. Trascina e rilascia **[!UICONTROL Location]** e seleziona **[!UICONTROL City]** con l’operatore **[!UICONTROL equals to]**, inserendo **[!UICONTROL Chicago]** nel valore.
-1. Per raggiungere tutte le persone che sono entrate a Chicago, senza far distinzione tra maiuscole e minuscole, deselezionare l’opzione che effettua tale distinzione.
+1. Per raggiungere tutte le persone che sono entrate a Chicago, senza distinzione maiuscole/minuscole, deseleziona l’opzione per distinzione maiuscole/minuscole.
 1. Fai clic su **[!UICONTROL Confirm]**.
 
 ## Creazione di una consegna e-mail{#creating-an-email-delivery}

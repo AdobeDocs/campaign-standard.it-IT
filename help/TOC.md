@@ -6,12 +6,10 @@ title: Guida di Campaign Standard
 breadcrumb-title: Documentazione di Campaign Standard
 nudge: true
 source-git-commit: 9e0971771221cdddebc96321268620557064b955
-workflow-type: ht
-source-wordcount: '1814'
+workflow-type: tm+mt
+source-wordcount: '1802'
 ht-degree: 100%
-
 ---
-
 # Documentazione di Adobe Campaign Standard {#using}
 
 + [Documentazione di Campaign Standard](campaign-standard-home.md)
