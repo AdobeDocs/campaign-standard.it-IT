@@ -124,7 +124,7 @@ Questo esempio mostra come preimpostare un flusso di lavoro che può essere riut
 
 1. Configurare l&#39;attività **[!UICONTROL Update data]** che si trova dopo l&#39;attività **[!UICONTROL Deduplication]** configurata in precedenza.
 
-   * Selezionare **[!UICONTROL Insert only]** come **[!UICONTROL Operation type]** poiché la transizione in entrata contiene solo profili non presenti nel database.
+   * Select **[!UICONTROL Insert only]** come **[!UICONTROL Operation type]** poiché la transizione in entrata contiene solo profili non presenti nel database.
    * Nella scheda **[!UICONTROL Identification]**, seleziona **[!UICONTROL Using reconciliation criteria]** e definisci una chiave tra **[!UICONTROL Dimension to update]** - Profili in questo caso - e il collegamento creato nell&#39;attività **[!UICONTROL Reconciliation]**. In questo esempio viene utilizzato il campo personalizzato **ID CRM**.
 
      ![](assets/import_template_example6.png)
