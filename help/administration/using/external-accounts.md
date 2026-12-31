@@ -108,7 +108,7 @@ Per evitare tali problemi, Adobe consiglia di seguire le best practice riportate
 
 Inoltre, tieni presente che gli IP pubblici da cui stai tentando di avviare la connessione SFTP devono essere aggiunti al inserisco nell&#39;elenco Consentiti di sull’istanza Campaign. L&#39;aggiunta di indirizzi IP al inserisco nell&#39;elenco Consentiti di autenticazione può essere richiesta tramite un [ticket di supporto](https://helpx.adobe.com/it/enterprise/using/support-for-experience-cloud.html), fornendo al contempo la chiave pubblica da utilizzare per l&#39;autenticazione.
 
-I server SFTP possono essere gestiti dal Pannello di controllo. Per ulteriori informazioni, consulta la [documentazione del Pannello di controllo](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/about-sftp-management.html?lang=it).
+I server SFTP possono essere gestiti dal Pannello di controllo. Per ulteriori informazioni, consulta la [documentazione del Pannello di controllo](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/about-sftp-management.html).
 
 >[!NOTE]
 >
@@ -118,7 +118,7 @@ I server SFTP possono essere gestiti dal Pannello di controllo. Per ulteriori in
 
 Per un account esterno OAuth 2.0, fornisci i seguenti dettagli:
 
-* Tipo di concessione **1&rbrace;: sono supportate solo** credenziali client **.**
+* Tipo di concessione **1}: sono supportate solo** credenziali client **.**
 * Un **URL API protetto**: immettere l&#39;endpoint di autorizzazione.
 * **Credenziali sensibili OAuth 2.0**: questa sezione è destinata alle credenziali sensibili per natura. I valori delle credenziali vengono nascosti sullo schermo dopo che sono stati aggiunti; a questo punto, non saranno leggibili né modificabili. Se l&#39;endpoint di autorizzazione richiede l&#39;inserimento di una determinata credenziale nell&#39;intestazione dell&#39;autorizzazione HTTP anziché nel parametro del corpo POST, è possibile selezionare l&#39;opzione Includi nell&#39;intestazione della credenziale.
 * **Credenziali non riservate OAuth 2.0**: questa sezione è destinata alle credenziali di natura non sensibile. I valori delle credenziali saranno visibili sullo schermo dopo che sono stati aggiunti; saranno anche modificabili.  Se l&#39;endpoint di autorizzazione richiede l&#39;inserimento di una determinata credenziale nell&#39;intestazione dell&#39;autorizzazione HTTP anziché nel parametro del corpo POST, è possibile selezionare l&#39;opzione Includi nell&#39;intestazione della credenziale.
